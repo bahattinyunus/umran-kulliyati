@@ -1,0 +1,582 @@
+[
+  {
+    "id": "haldun-1377-01",
+    "yazar": "İbn Haldun",
+    "eser": "Mukaddime",
+    "yil": 1377,
+    "tur": "dogrudan_ceviri",
+    "etiketler": ["umran", "tarihsel-nedensellik", "kurucular"],
+    "metin": "Geçmişler geleceğe, suyun suya benzemesinden daha çok benzer.",
+    "not": "Popüler kültürde yanlış atfedilen 'Coğrafya kaderdir' kalıbıyla karıştırılmamalıdır."
+  },
+  {
+    "id": "haldun-1377-02",
+    "yazar": "İbn Haldun",
+    "eser": "Mukaddime",
+    "yil": 1377,
+    "tur": "dogrudan_ceviri",
+    "etiketler": ["umran", "toplum", "sosyoloji-101"],
+    "metin": "İnsan tabiatı gereği medenidir (toplum hâlinde yaşamaya mecburdur).",
+    "not": "Arapça 'el-insânu medeniyyun bi't-tab' ifadesi; Aristoteles'in zoon politikon kavramıyla diyalog hâlindedir."
+  },
+  {
+    "id": "haldun-1377-03",
+    "yazar": "İbn Haldun",
+    "eser": "Mukaddime",
+    "yil": 1377,
+    "tur": "kavramsal_aktarim",
+    "etiketler": ["umran", "metodoloji", "tarihsel-nedensellik"],
+    "metin": "Tarih, görünenin ötesinde olayların kökenini, oluş nedenlerini ve derin ilkelerini inceleme sanatıdır.",
+    "not": "Mukaddime'nin girişinde tarihin zahirî (dışsal) ve batınî (derin nedensel) boyutları arasındaki ayrımı özetler."
+  },
+  {
+    "id": "mills-1959-01",
+    "yazar": "C. Wright Mills",
+    "eser": "Sosyolojik Tahayyül",
+    "yil": 1959,
+    "tur": "dogrudan_ceviri",
+    "etiketler": ["muhayyile", "yapi-fail", "sosyoloji-101"],
+    "metin": "Ne bireyin yaşamı ne de bir toplumun tarihi, her ikisi de anlaşılmadan anlaşılabilir.",
+    "not": "İngilizce özgün: Neither the life of an individual nor the history of a society can be understood without understanding both."
+  },
+  {
+    "id": "mills-1959-02",
+    "yazar": "C. Wright Mills",
+    "eser": "Sosyolojik Tahayyül",
+    "yil": 1959,
+    "tur": "kavramsal_aktarim",
+    "etiketler": ["muhayyile", "yapi-fail", "sosyoloji-101"],
+    "metin": "Kişisel çevre içindeki sorunlar ile toplumsal yapının kamusal meseleleri arasındaki ayrım, sosyolojik tahayyülün en temel aracıdır.",
+    "not": "Personal troubles of milieu vs. public issues of social structure ayrımı."
+  },
+  {
+    "id": "donne-1624-01",
+    "yazar": "John Donne",
+    "eser": "Devotions Upon Emergent Occasions",
+    "yil": 1624,
+    "tur": "dogrudan_ceviri",
+    "etiketler": ["toplum", "dayanisma", "muhayyile"],
+    "metin": "Hiçbir insan tek başına bir ada değildir; herkes kıtanın bir parçası, ana karanın bir bölümüdür.",
+    "not": "İngilizce özgün: No man is an island, entire of itself; every man is a piece of the continent, a part of the main (Meditation XVII)."
+  },
+  {
+    "id": "berger-1963-01",
+    "yazar": "Peter L. Berger",
+    "eser": "Sosyolojiye Çağrı",
+    "yil": 1963,
+    "tur": "dogrudan_ceviri",
+    "etiketler": ["muhayyile", "sosyoloji-101", "sagduyu"],
+    "metin": "Sosyolojinin ilk bilgeliği şudur: Şeyler göründükleri gibi değildir.",
+    "not": "İngilizce özgün: The first wisdom of sociology is this — things are not what they seem."
+  },
+  {
+    "id": "bauman-1990-01",
+    "yazar": "Zygmunt Bauman",
+    "eser": "Sosyolojik Düşünmek",
+    "yil": 1990,
+    "tur": "kavramsal_ozet",
+    "etiketler": ["muhayyile", "sosyoloji-101", "elestirel-dusunme"],
+    "metin": "Sosyoloji, aşina olanı yabancılaştırma ve doğal görünenin tarihsel olarak nasıl kurulduğunu açığa çıkarma sanatıdır.",
+    "not": "Bauman'ın defamiliarization (yabancılaştırma) yaklaşımının kavramsal özeti."
+  },
+  {
+    "id": "aristoteles-350-01",
+    "yazar": "Aristoteles",
+    "eser": "Politika",
+    "yil": -350,
+    "tur": "dogrudan_ceviri",
+    "etiketler": ["toplum", "siyaset", "klasikler"],
+    "metin": "İnsan doğası gereği siyasal ve toplumsal bir hayvandır.",
+    "not": "Yunanca özgün: Zoon politikon (Politika, I. Kitap)."
+  },
+  {
+    "id": "marx-1852-01",
+    "yazar": "Karl Marx",
+    "eser": "Louis Bonaparte'ın 18 Brumaire'i",
+    "yil": 1852,
+    "tur": "dogrudan_ceviri",
+    "etiketler": ["yapi-fail", "tarih", "kurucular"],
+    "metin": "İnsanlar kendi tarihlerini kendileri yaparlar; ama bunu kendi seçtikleri koşullar altında değil, doğrudan karşılarında buldukları, verilmiş ve geçmişten devralınmış koşullar altında yaparlar.",
+    "not": "Yapı-fail (structure-agency) geriliminin en klasik formülasyonlarından biridir."
+  },
+  {
+    "id": "comte-1830-01",
+    "yazar": "Auguste Comte",
+    "eser": "Pozitif Felsefe Dersleri",
+    "yil": 1830,
+    "tur": "dogrudan_ceviri",
+    "etiketler": ["pozitivizm", "metodoloji", "kurucular"],
+    "metin": "Bilmek, öngörmek içindir; öngörmek ise güç sahibi olmak (önlem almak) içindir.",
+    "not": "Fransızca özgün: Savoir pour prévoir, afin de pouvoir."
+  },
+  {
+    "id": "marx-engels-1848-01",
+    "yazar": "Karl Marx & Friedrich Engels",
+    "eser": "Komünist Manifesto",
+    "yil": 1848,
+    "tur": "dogrudan_ceviri",
+    "etiketler": ["sinif", "catisma", "kurucular"],
+    "metin": "Bugüne kadar var olan bütün toplumların tarihi, sınıf savaşımlarının tarihidir.",
+    "not": "Manifesto'nun I. Bölümünün açılış cümlesi."
+  },
+  {
+    "id": "marx-engels-1848-02",
+    "yazar": "Karl Marx & Friedrich Engels",
+    "eser": "Komünist Manifesto",
+    "yil": 1848,
+    "tur": "dogrudan_ceviri",
+    "etiketler": ["modernite", "kapitalizm", "kurucular"],
+    "metin": "Katı olan her şey buharlaşıyor, kutsal olan her şey dünyevileşiyor ve insanlar sonunda yaşam koşullarına ve birbirleriyle olan ilişkilerine ayık gözlerle bakmak zorunda kalıyor.",
+    "not": "Almanca: Alles Ständische und Stehende verdampft; Marshall Berman'ın modernite çözümlemesine de adını vermiştir."
+  },
+  {
+    "id": "marx-1859-01",
+    "yazar": "Karl Marx",
+    "eser": "Ekonomi Politiğin Eleştirisine Katkı",
+    "yil": 1859,
+    "tur": "dogrudan_ceviri",
+    "etiketler": ["altyapi-ustyapi", "bilinc", "kurucular"],
+    "metin": "İnsanların varlığını belirleyen bilinçleri değildir; tersine, onların bilinçlerini belirleyen toplumsal varlıklarıdır.",
+    "not": "Tarihsel materyalizmin temel önermesi (Önsöz)."
+  },
+  {
+    "id": "marx-1845-01",
+    "yazar": "Karl Marx",
+    "eser": "Feuerbach Üzerine Tezler (XI. Tez)",
+    "yil": 1845,
+    "tur": "dogrudan_ceviri",
+    "etiketler": ["praksis", "elestirel-kuram", "kurucular"],
+    "metin": "Filozoflar dünyayı yalnızca çeşitli biçimlerde yorumlamışlardır; oysa asıl mesele onu değiştirmektir.",
+    "not": "Almanca: Die Philosophen haben die Welt nur verschieden interpretiert; es kömmt drauf an, sie zu verändern."
+  },
+  {
+    "id": "marx-1844-01",
+    "yazar": "Karl Marx",
+    "eser": "Hegel'in Hukuk Felsefesinin Eleştirisine Katkı",
+    "yil": 1844,
+    "tur": "dogrudan_ceviri",
+    "etiketler": ["din", "yabancilasma", "dogruluk-notu"],
+    "metin": "Din, ezilen yaratığın iç çekişi, kalpsiz bir dünyanın kalbi, ruhsuz koşulların ruhudur. Halkın afyonudur.",
+    "not": "Sıklıkla yalnızca son cümlesiyle bağlamından koparılarak aktarılan pasajın tam hâli."
+  },
+  {
+    "id": "durkheim-1895-01",
+    "yazar": "Émile Durkheim",
+    "eser": "Sosyolojik Yöntemin Kuralları",
+    "yil": 1895,
+    "tur": "dogrudan_ceviri",
+    "etiketler": ["metodoloji", "toplumsal-olgu", "kurucular"],
+    "metin": "Toplumsal olguları şeyler gibi ele alınız.",
+    "not": "Fransızca özgün: Traiter les faits sociaux comme des choses."
+  },
+  {
+    "id": "durkheim-1895-02",
+    "yazar": "Émile Durkheim",
+    "eser": "Sosyolojik Yöntemin Kuralları",
+    "yil": 1895,
+    "tur": "kavramsal_ozet",
+    "etiketler": ["toplumsal-olgu", "sui-generis", "bilim"],
+    "metin": "Bütün, kendisini oluşturan parçaların niteliksel toplamını aşar.",
+    "not": "Durkheim'ın toplumun 'sui generis' (kendine özgü) gerçeklik olduğu tezinin özeti."
+  },
+  {
+    "id": "weber-1919-01",
+    "yazar": "Max Weber",
+    "eser": "Bir Meslek Olarak Siyaset",
+    "yil": 1919,
+    "tur": "dogrudan_ceviri",
+    "etiketler": ["devlet", "iktidar", "kurucular"],
+    "metin": "Devlet, belirli bir toprak parçası üzerinde meşru fiziksel şiddet kullanma tekelini başarıyla elinde bulunduran insan topluluğudur.",
+    "not": "Almanca: Politik als Beruf (1919)."
+  },
+  {
+    "id": "weber-1905-01",
+    "yazar": "Max Weber",
+    "eser": "Protestan Ahlakı ve Kapitalizmin Ruhu",
+    "yil": 1905,
+    "tur": "kavramsal_ozet",
+    "etiketler": ["rasyonellesme", "burokrasi", "dogruluk-notu"],
+    "metin": "Modern insanın büyüden arındırılmış dünyasında, teknik ve bürokratik rasyonellik, amaçlara ulaşmanın aracı olmaktan çıkıp bizi kuşatan bir düzene dönüşür.",
+    "not": "Weber'in özgün ifadesi 'stahlhartes Gehäuse' (çelik kadar sert kabuk) şeklindedir; 'demir kafes' (iron cage) Talcott Parsons'ın 1930 çevirisidir."
+  },
+  {
+    "id": "simmel-1903-01",
+    "yazar": "Georg Simmel",
+    "eser": "Metropol ve Zihinsel Yaşam",
+    "yil": 1903,
+    "tur": "dogrudan_ceviri",
+    "etiketler": ["kent", "metropol", "kurucular"],
+    "metin": "Büyük kentin psikolojik temeli, içsel ve dışsal uyaranların hızlı ve kesintisiz değişiminden doğan sinirsel uyarılmanın yoğunlaşmasıdır.",
+    "not": "Almanca: Die Großstädte und das Geistesleben (1903)."
+  },
+  {
+    "id": "simmel-1903-02",
+    "yazar": "Georg Simmel",
+    "eser": "Metropol ve Zihinsel Yaşam",
+    "yil": 1903,
+    "tur": "kavramsal_ozet",
+    "etiketler": ["kent", "gundelik-hayat", "yabancilasma"],
+    "metin": "Modern kent insanı, yüzlerce yabancıyla omuz omuza yaşarken duygusal bir korunma kalkanı olarak mesafeli ve kayıtsız bir kabuğa çekilir.",
+    "not": "Simmel'in 'blasé' (bıkkın) tavır kavramının özeti."
+  },
+  {
+    "id": "simmel-1908-01",
+    "yazar": "Georg Simmel",
+    "eser": "Yabancı",
+    "yil": 1908,
+    "tur": "dogrudan_ceviri",
+    "etiketler": ["yabanci", "kent", "etkilesim"],
+    "metin": "Yabancı, bugün gelip yarın giden gezgin değil; bugün gelip yarın da kalan kişidir.",
+    "not": "Almanca: Exkurs über den Fremden, Soziologie (1908)."
+  },
+  {
+    "id": "dubois-1903-01",
+    "yazar": "W. E. B. Du Bois",
+    "eser": "Siyahların Ruhları",
+    "yil": 1903,
+    "tur": "dogrudan_ceviri",
+    "etiketler": ["irk", "esitsizlik", "kurucular"],
+    "metin": "Yirminci yüzyılın sorunu, renk çizgisinin sorunudur.",
+    "not": "İngilizce özgün: The problem of the Twentieth Century is the problem of the color-line."
+  },
+  {
+    "id": "dubois-1903-02",
+    "yazar": "W. E. B. Du Bois",
+    "eser": "Siyahların Ruhları",
+    "yil": 1903,
+    "tur": "dogrudan_ceviri",
+    "etiketler": ["cifte-bilinc", "kimlik", "esitsizlik"],
+    "metin": "Çifte bilinç: İnsanın kendisini daima başkalarının gözünden görme; ruhunu, kendisine eğlenmiş bir küçümseme ve acımayla bakan bir dünyanın ölçüsüyle tartma duygusudur.",
+    "not": "Double consciousness kavramının The Souls of Black Folk (1903) içindeki klasik tanımı."
+  },
+  {
+    "id": "thomas-1928-01",
+    "yazar": "William I. Thomas & Dorothy Swaine Thomas",
+    "eser": "The Child in America",
+    "yil": 1928,
+    "tur": "dogrudan_ceviri",
+    "etiketler": ["etkilesimcilik", "islevselcilik", "sosyoloji-101"],
+    "metin": "İnsanlar durumları gerçek olarak tanımlarlarsa, o durumlar sonuçları bakımından gerçektir.",
+    "not": "Thomas Teoremi; Robert K. Merton'un 'kendini gerçekleştiren kehanet' kavramının temelidir."
+  },
+  {
+    "id": "cooley-1902-01",
+    "yazar": "Charles Horton Cooley",
+    "eser": "İnsan Doğası ve Toplumsal Düzen",
+    "yil": 1902,
+    "tur": "kavramsal_ozet",
+    "etiketler": ["benlik", "etkilesimcilik", "sosyoloji-101"],
+    "metin": "Ben, kendimi sandığım kişi değilim; senin beni sandığını sandığım kişiyim.",
+    "not": "Cooley'nin 'Ayna Benlik' (Looking-Glass Self) kuramının popülerleşmiş özeti."
+  },
+  {
+    "id": "adorno-1951-01",
+    "yazar": "Theodor W. Adorno",
+    "eser": "Minima Moralia",
+    "yil": 1951,
+    "tur": "dogrudan_ceviri",
+    "etiketler": ["frankfurt-okulu", "elestirel-kuram", "etik"],
+    "metin": "Yanlış yaşam doğru yaşanamaz.",
+    "not": "Almanca özgün: Es gibt kein richtiges Leben im falschen (Aforizma 18)."
+  },
+  {
+    "id": "benjamin-1940-01",
+    "yazar": "Walter Benjamin",
+    "eser": "Tarih Kavramı Üzerine (VII. Tez)",
+    "yil": 1940,
+    "tur": "dogrudan_ceviri",
+    "etiketler": ["frankfurt-okulu", "kultur", "tarih"],
+    "metin": "Hiçbir kültür belgesi yoktur ki aynı zamanda bir barbarlık belgesi olmasın.",
+    "not": "Almanca özgün: Es ist niemals ein Dokument der Kultur, ohne zugleich ein solches der Barbarei zu sein."
+  },
+  {
+    "id": "marcuse-1964-01",
+    "yazar": "Herbert Marcuse",
+    "eser": "Tek Boyutlu İnsan",
+    "yil": 1964,
+    "tur": "dogrudan_ceviri",
+    "etiketler": ["frankfurt-okulu", "ozgurluk", "tuketim"],
+    "metin": "Gelişmiş sanayi uygarlığında rahat, pürüzsüz, akılcı ve demokratik bir özgürlüksüzlük hüküm sürer.",
+    "not": "İngilizce özgün: A comfortable, smooth, reasonable, democratic unfreedom prevails in advanced industrial civilization."
+  },
+  {
+    "id": "foucault-1976-01",
+    "yazar": "Michel Foucault",
+    "eser": "Cinselliğin Tarihi, Cilt 1",
+    "yil": 1976,
+    "tur": "dogrudan_ceviri",
+    "etiketler": ["iktidar", "post-yapisalcilik", "soylem"],
+    "metin": "İktidar her yerdedir; her şeyi kapsadığı için değil, her yerden geldiği için.",
+    "not": "Fransızca özgün: Le pouvoir est partout; ce n'est pas qu'il englobe tout, c'est qu'il vient de partout."
+  },
+  {
+    "id": "foucault-1975-01",
+    "yazar": "Michel Foucault",
+    "eser": "Hapishanenin Doğuşu",
+    "yil": 1975,
+    "tur": "dogrudan_ceviri",
+    "etiketler": ["gozetim", "iktidar", "panoptikon"],
+    "metin": "Görülebilirlik bir tuzaktır.",
+    "not": "Fransızca özgün: La visibilité est un piège (Panoptikon analizi)."
+  },
+  {
+    "id": "foucault-1975-02",
+    "yazar": "Michel Foucault",
+    "eser": "Hapishanenin Doğuşu",
+    "yil": 1975,
+    "tur": "dogrudan_ceviri",
+    "etiketler": ["iktidar", "bilgi", "post-yapisalcilik"],
+    "metin": "İktidar ve bilgi doğrudan birbirini içerir; karşılıklı bir bilgi alanı oluşturmadan iktidar ilişkisi kurulamaz; aynı anda iktidar ilişkileri varsaymadan ve oluşturmadan da bilgi üretilemez.",
+    "not": "Bilgi-iktidar (savoir-pouvoir) ekseninin temel tanımı."
+  },
+  {
+    "id": "bourdieu-1979-01",
+    "yazar": "Pierre Bourdieu",
+    "eser": "Ayrım (La Distinction)",
+    "yil": 1979,
+    "tur": "dogrudan_ceviri",
+    "etiketler": ["habitus", "sinif", "kulturel-sermaye"],
+    "metin": "Beğeni sınıflandırır; sınıflandırırken sınıflandırıcıyı da sınıflandırır.",
+    "not": "Fransızca özgün: Le goût classe, et classe celui qui classe."
+  },
+  {
+    "id": "bourdieu-2001-01",
+    "yazar": "Pierre Bourdieu",
+    "eser": "La sociologie est un sport de combat",
+    "yil": 2001,
+    "tur": "dogrudan_ceviri",
+    "etiketler": ["sosyoloji-101", "elestirel-dusunme", "iliskisel-sosyoloji"],
+    "metin": "Sosyoloji bir dövüş sporudur.",
+    "not": "Bourdieu bu sözle sosyolojinin saldırı değil, kendini savunma (öz-savunma) sanatı olduğunu vurgular."
+  },
+  {
+    "id": "fanon-1952-01",
+    "yazar": "Frantz Fanon",
+    "eser": "Siyah Deri, Beyaz Maskeler",
+    "yil": 1952,
+    "tur": "kavramsal_aktarim",
+    "etiketler": ["dil", "kultur", "post-kolonyal"],
+    "metin": "Dil, kültürün sadece taşıyıcısı değil, aynı zamanda sınırıdır; konuşmak, bir dilin yapısını üstlenmek ve bir kültürün ağırlığını omuzlamaktır.",
+    "not": "İlk yarı kavramsal giriş, ikinci yarı Fanon'un Peau noire, masques blancs (1952) I. Bölümünden aktarımdır."
+  },
+  {
+    "id": "beauvoir-1949-01",
+    "yazar": "Simone de Beauvoir",
+    "eser": "İkinci Cinsiyet",
+    "yil": 1949,
+    "tur": "dogrudan_ceviri",
+    "etiketler": ["toplumsal-cinsiyet", "toplumsallasma", "sosyoloji-101"],
+    "metin": "Kadın doğulmaz, kadın olunur.",
+    "not": "Fransızca özgün: On ne naît pas femme: on le devient."
+  },
+  {
+    "id": "gokalp-1923-01",
+    "yazar": "Ziya Gökalp",
+    "eser": "Türkçülüğün Esasları",
+    "yil": 1923,
+    "tur": "dogrudan_ceviri",
+    "etiketler": ["turk-sosyolojisi", "kultur", "medeniyet"],
+    "metin": "Hars millîdir, medeniyet beynelmileldir.",
+    "not": "Gökalp'in kültür (hars) ve uygarlık (medeniyet) ayrımının çekirdek formülü."
+  },
+  {
+    "id": "meric-1974-01",
+    "yazar": "Cemil Meriç",
+    "eser": "Bu Ülke",
+    "yil": 1974,
+    "tur": "dogrudan_ceviri",
+    "etiketler": ["turk-sosyolojisi", "ideoloji", "elestirel-dusunme"],
+    "metin": "İzm'ler, idrakimize giydirilen deli gömlekleridir.",
+    "not": "Türk düşünce hayatında hazır kalıp ideolojilere yöneltilen en meşhur eleştirilerden biridir."
+  },
+  {
+    "id": "meric-1974-02",
+    "yazar": "Cemil Meriç",
+    "eser": "Bu Ülke",
+    "yil": 1974,
+    "tur": "dogrudan_ceviri",
+    "etiketler": ["turk-sosyolojisi", "dil", "kultur"],
+    "metin": "Kamus namustur.",
+    "not": "Dil ve sözlüğün (kamus) bir toplumun hafızası ve haysiyeti olduğunu vurgulayan ifade."
+  },
+  {
+    "id": "debord-1967-01",
+    "yazar": "Guy Debord",
+    "eser": "Gösteri Toplumu (§1)",
+    "yil": 1967,
+    "tur": "dogrudan_ceviri",
+    "etiketler": ["medya", "gosteri", "gec-modernite"],
+    "metin": "Doğrudan yaşanmış olan her şey, yerini bir temsile bırakmıştır.",
+    "not": "Fransızca özgün: Tout ce qui était directement vécu s'est éloigné dans une représentation."
+  },
+  {
+    "id": "debord-1967-02",
+    "yazar": "Guy Debord",
+    "eser": "Gösteri Toplumu (§4)",
+    "yil": 1967,
+    "tur": "dogrudan_ceviri",
+    "etiketler": ["medya", "gosteri", "toplum"],
+    "metin": "Gösteri, imgeler toplamı değil; imgeler aracılığıyla kurulan insanlar arası toplumsal ilişkidir.",
+    "not": "Dijital sosyal medya platformlarını çözümlemede hâlâ merkezi referanstır."
+  },
+  {
+    "id": "mcluhan-1964-01",
+    "yazar": "Marshall McLuhan",
+    "eser": "Medyayı Anlamak",
+    "yil": 1964,
+    "tur": "dogrudan_ceviri",
+    "etiketler": ["medya", "teknoloji", "gec-modernite"],
+    "metin": "Araç, mesajın kendisidir.",
+    "not": "İngilizce özgün: The medium is the message."
+  },
+  {
+    "id": "han-2010-01",
+    "yazar": "Byung-Chul Han",
+    "eser": "Yorgunluk Toplumu",
+    "yil": 2010,
+    "tur": "dogrudan_ceviri",
+    "etiketler": ["gec-modernite", "performans", "yabancilasma"],
+    "metin": "Yirmi birinci yüzyılın toplumu artık disiplin toplumu değil, performans toplumudur. Sakinleri de artık 'itaat öznesi' değil, 'performans öznesidir'. Onlar kendilerinin girişimcileridir.",
+    "not": "Foucault'nun disiplin toplumu analizini neoliberal öz-sömürü çağına uyarlayan temel tez."
+  },
+  {
+    "id": "han-2014-01",
+    "yazar": "Byung-Chul Han",
+    "eser": "Psikopolitika",
+    "yil": 2014,
+    "tur": "kavramsal_aktarim",
+    "etiketler": ["ozgurluk", "gozetim", "algoritmik-toplum"],
+    "metin": "Kendini sürekli optimize etmeye zorlanan özgür özne, kendi kendisinin hem mahkûmu hem gardiyanıdır.",
+    "not": "Gönüllü veri paylaşımı ve öz-optimizasyon baskısının psikopolitik analizi."
+  },
+  {
+    "id": "kranzberg-1986-01",
+    "yazar": "Melvin Kranzberg",
+    "eser": "Kranzberg'in Teknoloji Yasaları",
+    "yil": 1986,
+    "tur": "dogrudan_ceviri",
+    "etiketler": ["teknoloji", "algoritmik-toplum", "bilim"],
+    "metin": "Teknoloji ne iyidir ne kötü; ama tarafsız da değildir.",
+    "not": "İngilizce özgün: Technology is neither good nor bad; nor is it neutral."
+  },
+  {
+    "id": "rousseau-1762-01",
+    "yazar": "Jean-Jacques Rousseau",
+    "eser": "Toplum Sözleşmesi",
+    "yil": 1762,
+    "tur": "dogrudan_ceviri",
+    "etiketler": ["ozgurluk", "siyaset", "klasikler"],
+    "metin": "İnsan özgür doğar, oysa her yerde zincire vurulmuştur.",
+    "not": "Fransızca özgün: L'homme est né libre, et partout il est dans les fers (I. Kitap, 1. Bölüm)."
+  },
+  {
+    "id": "lorde-1984-01",
+    "yazar": "Audre Lorde",
+    "eser": "Sister Outsider",
+    "yil": 1984,
+    "tur": "dogrudan_ceviri",
+    "etiketler": ["ozgurluk", "esitsizlik", "elestirel-kuram"],
+    "metin": "Efendinin araçları, efendinin evini asla yıkmaz.",
+    "not": "İngilizce özgün: For the master's tools will never dismantle the master's house."
+  },
+  {
+    "id": "gramsci-1930-01",
+    "yazar": "Antonio Gramsci",
+    "eser": "Hapishane Defterleri",
+    "yil": 1930,
+    "tur": "dogrudan_ceviri",
+    "etiketler": ["hegemonya", "iktidar", "kriz"],
+    "metin": "Eski ölüyor, yeni henüz doğamıyor; bu alacakaranlıkta çok çeşitli marazlı belirtiler ortaya çıkıyor.",
+    "not": "İtalyanca özgün: Il vecchio muore e il nuovo non può nascere: in questo interregno si verificano i fenomeni morbosi più svariati."
+  },
+  {
+    "id": "gramsci-1929-01",
+    "yazar": "Antonio Gramsci",
+    "eser": "L'Ordine Nuovo / Hapishane Defterleri",
+    "yil": 1929,
+    "tur": "dogrudan_ceviri",
+    "etiketler": ["iktidar", "praksis", "elestirel-dusunme"],
+    "metin": "Aklın kötümserliği, iradenin iyimserliği.",
+    "not": "Gramsci bu formülü Romain Rolland'dan esinlenerek siyasal ve entelektüel ilke hâline getirmiştir."
+  },
+  {
+    "id": "arendt-1963-01",
+    "yazar": "Hannah Arendt",
+    "eser": "Eichmann Kudüs'te",
+    "yil": 1963,
+    "tur": "kavramsal_ozet",
+    "etiketler": ["burokrasi", "iktidar", "etik"],
+    "metin": "Kötülüğün en korkunç yanı her zaman canavarca niyetler değil; düşünmeyi ve başkasının yerine geçmeyi terk eden bürokratik sıradanlıktır.",
+    "not": "Arendt'in 'kötülüğün sıradanlığı' (banality of evil) tezinin özeti."
+  },
+  {
+    "id": "orwell-1946-01",
+    "yazar": "George Orwell",
+    "eser": "Siyaset ve İngiliz Dili",
+    "yil": 1946,
+    "tur": "dogrudan_ceviri",
+    "etiketler": ["dil", "siyaset", "soylem"],
+    "metin": "Siyasal düşünce dili bozuyorsa, dil de düşünceyi bozar.",
+    "not": "İngilizce özgün: If thought corrupts language, language can also corrupt thought."
+  },
+  {
+    "id": "geertz-1973-01",
+    "yazar": "Clifford Geertz",
+    "eser": "Kültürlerin Yorumlanması",
+    "yil": 1973,
+    "tur": "dogrudan_ceviri",
+    "etiketler": ["kultur", "anlam", "dogruluk-notu"],
+    "metin": "İnsan, kendi ördüğü anlam ağları içinde asılı kalmış bir hayvandır.",
+    "not": "Doğruluk Notu: Sıklıkla doğrudan Max Weber'e atfedilse de Geertz'in 'Max Weber'e katılarak inanıyorum ki...' diye başlayan kendi formülasyonudur."
+  },
+  {
+    "id": "nietzsche-1886-01",
+    "yazar": "Friedrich Nietzsche",
+    "eser": "Ölümünden Sonraki Notlar (Nachlass)",
+    "yil": 1886,
+    "tur": "dogrudan_ceviri",
+    "etiketler": ["epistemoloji", "yorum", "gerceklik"],
+    "metin": "Gerçekler yoktur, yalnızca yorumlar vardır.",
+    "not": "Almanca: Nein, gerade Tatsachen gibt es nicht, nur Interpretationen (Nachlass 1886–1887, 7[60])."
+  },
+  {
+    "id": "baudrillard-1981-01",
+    "yazar": "Jean Baudrillard",
+    "eser": "Simülakrlar ve Simülasyon",
+    "yil": 1981,
+    "tur": "kavramsal_ozet",
+    "etiketler": ["simulasyon", "medya", "gec-modernite"],
+    "metin": "Gerçek ile imge arasındaki farkın silindiği bir çağda, kopya aslın yerine geçmektedir.",
+    "not": "Hiper-gerçeklik (hyperreality) kavramının özeti."
+  },
+  {
+    "id": "bauman-2003-01",
+    "yazar": "Zygmunt Bauman",
+    "eser": "Akışkan Aşk",
+    "yil": 2003,
+    "tur": "kavramsal_ozet",
+    "etiketler": ["akiskan-modernite", "gundelik-hayat", "dayanisma"],
+    "metin": "İnsanlar yalnızlaştıkça daha çok bağlantı kurar; ama bağlantıların sayısı arttıkça dayanışmanın derinliği çoğu zaman incelir.",
+    "not": "Bauman'ın bağ (bond) ile bağlantı (connection) arasındaki ayrımının özeti."
+  },
+  {
+    "id": "becker-1963-01",
+    "yazar": "Howard S. Becker",
+    "eser": "Haricîler (Outsiders)",
+    "yil": 1963,
+    "tur": "kavramsal_aktarim",
+    "etiketler": ["sapma", "etiketleme", "sosyoloji-101"],
+    "metin": "Sapma, kişinin yaptığı eylemin kendi niteliği değil; başkalarının kurallarını ve yaptırımlarını o kişiye uygulama sürecinin sonucudur.",
+    "not": "Etiketleme kuramının (labeling theory) çekirdek önermesi."
+  },
+  {
+    "id": "goodhart-1975-01",
+    "yazar": "Charles Goodhart",
+    "eser": "Problems of Monetary Management",
+    "yil": 1975,
+    "tur": "kavramsal_aktarim",
+    "etiketler": ["metodoloji", "olcum", "algoritmik-toplum"],
+    "metin": "Bir ölçüt hedef hâline geldiğinde, iyi bir ölçüt olmaktan çıkar.",
+    "not": "Marilyn Strathern'in (1997) antropoloji ve yükseköğretim denetimi bağlamında yaygınlaştırdığı özlü formülasyon."
+  }
+]

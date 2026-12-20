@@ -1,0 +1,103 @@
+asama_1_ciraklik:
+  baslik: "1. Çıraklık (Sosyoloji 101)"
+  hedef: "Sosyolojik gözlüğü takmak ve sağduyu ile sosyolojik muhayyile arasındaki farkı kavramak"
+  eserler:
+    - yazar: "C. Wright Mills"
+      eser: "Sosyolojik Tahayyül"
+      yil: 1959
+      odak: "Kişisel sorunlar ile kamusal meseleler arasındaki köprü"
+    - yazar: "Peter L. Berger"
+      eser: "Sosyolojiye Çağrı"
+      yil: 1963
+      odak: "Gündelik dünyanın maskesini indirme ve insani bakış"
+    - yazar: "Zygmunt Bauman"
+      eser: "Sosyolojik Düşünmek"
+      yil: 1990
+      odak: "Aşina olanı yabancılaştırma ve özgürlük-bağımlılık gerilimi"
+    - yazar: "Anthony Giddens"
+      eser: "Sosyoloji"
+      yil: 1989
+      odak: "Kapsamlı lisans düzeyi Sosyoloji 101 başvuru omurgası"
+
+asama_2_kalfalik:
+  baslik: "2. Kalfalık (Klasikler)"
+  hedef: "Kurucu omurgayı birincil metinlerden kavramak"
+  eserler:
+    - yazar: "İbn Haldun"
+      eser: "Mukaddime (Seçmeler)"
+      yil: 1377
+      odak: "Umran ilmi, asabiyet ve uygarlıkların döngüsel yasaları"
+    - yazar: "Karl Marx & Friedrich Engels"
+      eser: "Komünist Manifesto ve Louis Bonaparte'ın 18 Brumaire'i"
+      yil: 1848
+      odak: "Sınıf çatışması, tarihsel materyalizm ve yapı-fail ilişkisi"
+    - yazar: "Émile Durkheim"
+      eser: "İntihar"
+      yil: 1897
+      odak: "Toplumsal bütünleşme, anomi ve ampirik istatistiksel yöntem"
+    - yazar: "Max Weber"
+      eser: "Protestan Ahlakı ve Kapitalizmin Ruhu"
+      yil: 1905
+      odak: "Zihniyet, rasyonelleşme, büyü bozumu ve çelik kabuk"
+    - yazar: "Georg Simmel"
+      eser: "Modern Kültürde Çatışma / Metropol ve Zihinsel Yaşam"
+      yil: 1903
+      odak: "Kent psikolojisi, yabancı ve gündelik etkileşim biçimleri"
+
+asama_3_ustalik:
+  baslik: "3. Ustalık (Modern Kuram ve Türk Sosyolojisi)"
+  hedef: "Yapı, iktidar, kültür ve yerel zihniyeti derinlemesine okumak"
+  eserler:
+    - yazar: "Erving Goffman"
+      eser: "Günlük Yaşamda Benliğin Sunumu"
+      yil: 1959
+      odak: "Dramaturji, ön sahne ve arka sahne performansı"
+    - yazar: "Michel Foucault"
+      eser: "Hapishanenin Doğuşu"
+      yil: 1975
+      odak: "Disiplin toplumu, panoptikon ve bilgi-iktidar ağı"
+    - yazar: "Pierre Bourdieu"
+      eser: "Pratik Nedenler"
+      yil: 1994
+      odak: "Habitus, alan, kültürel ve sembolik sermaye"
+    - yazar: "Şerif Mardin"
+      eser: "Türkiye'de Toplum ve Siyaset"
+      yil: 1990
+      odak: "Merkez-çevre modeli ve Türk modernleşmesinin kültürel kodları"
+    - yazar: "Mübeccel B. Kıray"
+      eser: "Ereğli: Ağır Sanayiden Önce Bir Sahil Kasabası"
+      yil: 1964
+      odak: "Tampon kurumlar ve hızlı toplumsal değişme"
+    - yazar: "Sabri F. Ülgener"
+      eser: "İktisadi Çözülmenin Ahlâk ve Zihniyet Dünyası"
+      yil: 1951
+      odak: "Osmanlı iktisadi zihniyeti ve Weberci çözümleme"
+    - yazar: "Cemil Meriç"
+      eser: "Bu Ülke"
+      yil: 1974
+      odak: "İdeolojiler eleştirisi, dil ve Doğu-Batı zihniyet kırılması"
+
+asama_4_cagdas:
+  baslik: "4. Çağdaş ve Algoritmik (XXI. Yüzyıl)"
+  hedef: "Dijital çağda insanı, gözetimi, hızı ve veriyi çözümlemek"
+  eserler:
+    - yazar: "Zygmunt Bauman"
+      eser: "Akışkan Modernite"
+      yil: 2000
+      odak: "Esneklik, güvencesizlik ve çözülen modern kurumlar"
+    - yazar: "Byung-Chul Han"
+      eser: "Yorgunluk Toplumu"
+      yil: 2010
+      odak: "Performans öznesi, öz-sömürü ve tükenmişlik"
+    - yazar: "Guy Debord"
+      eser: "Gösteri Toplumu"
+      yil: 1967
+      odak: "İmgeler aracılığıyla kurulan toplumsal ilişkiler"
+    - yazar: "Shoshana Zuboff"
+      eser: "Gözetim Kapitalizmi Çağı"
+      yil: 2019
+      odak: "Davranışsal artık veri ve tahmin piyasaları"
+    - yazar: "Kate Crawford"
+      eser: "Yapay Zekâ Atlası"
+      yil: 2021
+      odak: "Yapay zekânın maddi altyapısı, emeği ve siyasal ekonomisi"

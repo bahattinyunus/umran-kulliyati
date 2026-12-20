@@ -1,0 +1,357 @@
+- id: ibn-haldun
+  ad: İbn Haldun
+  donem: "1332-1406"
+  ekol: Umran İlmi / Tarihsel Sosyoloji
+  cekirdek_kavramlar:
+    - umran
+    - asabiyet
+    - bedavet_hadaret
+    - hanedan_dongusu
+  bas_yapitlar:
+    - "Mukaddime (1377)"
+
+- id: auguste-comte
+  ad: Auguste Comte
+  donem: "1798-1857"
+  ekol: Pozitivizm
+  cekirdek_kavramlar:
+    - pozitivizm
+    - uc_hal_yasasi
+    - toplumsal_statik_dinamik
+  bas_yapitlar:
+    - "Pozitif Felsefe Dersleri (1830-1842)"
+
+- id: harriet-martineau
+  ad: Harriet Martineau
+  donem: "1802-1876"
+  ekol: Erken Metodoloji / Eleştirel Gözlem
+  cekirdek_kavramlar:
+    - sistematik_gozlem
+    - kurumsal_celiski
+    - toplumsal_ahlak
+  bas_yapitlar:
+    - "Toplumda Ahlâk ve Görgü (1838)"
+    - "Amerika'da Toplum (1837)"
+
+- id: karl-marx
+  ad: Karl Marx
+  donem: "1818-1883"
+  ekol: Tarihsel Materyalizm / Çatışma Kuramı
+  cekirdek_kavramlar:
+    - sinif_mucadelesi
+    - yabancilasma
+    - altyapi_ustyapi
+    - arti_deger
+  bas_yapitlar:
+    - "Komünist Manifesto (1848)"
+    - "Louis Bonaparte'ın 18 Brumaire'i (1852)"
+    - "Kapital, Cilt I (1867)"
+
+- id: emile-durkheim
+  ad: Émile Durkheim
+  donem: "1858-1917"
+  ekol: Yapısal İşlevselcilik / Sosyolojik Gerçekçilik
+  cekirdek_kavramlar:
+    - toplumsal_olgu
+    - anomi
+    - mekanik_organik_dayanisma
+    - kutsal_profan
+  bas_yapitlar:
+    - "Toplumsal İşbölümü (1893)"
+    - "Sosyolojik Yöntemin Kuralları (1895)"
+    - "İntihar (1897)"
+    - "Dini Hayatın İlkel Biçimleri (1912)"
+
+- id: max-weber
+  ad: Max Weber
+  donem: "1864-1920"
+  ekol: Yorumlayıcı Sosyoloji (Verstehen)
+  cekirdek_kavramlar:
+    - verstehen
+    - ideal_tip
+    - rasyonellesme
+    - burokrasi
+    - buyu_bozumu
+    - mesru_otorite
+  bas_yapitlar:
+    - "Protestan Ahlakı ve Kapitalizmin Ruhu (1905)"
+    - "Bir Meslek Olarak Siyaset (1919)"
+    - "Ekonomi ve Toplum (1922)"
+
+- id: georg-simmel
+  ad: Georg Simmel
+  donem: "1858-1918"
+  ekol: Biçimsel Mikro Sosyoloji
+  cekirdek_kavramlar:
+    - yabanci
+    - blase_tavir
+    - diad_triad
+    - toplumsal_bicim
+  bas_yapitlar:
+    - "Paranın Felsefesi (1900)"
+    - "Metropol ve Zihinsel Yaşam (1903)"
+    - "Sosyoloji (1908)"
+
+- id: web-du-bois
+  ad: W. E. B. Du Bois
+  donem: "1868-1963"
+  ekol: Tarihsel-Ampirik Kent ve Eşitsizlik Sosyolojisi
+  cekirdek_kavramlar:
+    - cifte_bilinc
+    - renk_cizgisi
+    - kentsel_etnografi
+  bas_yapitlar:
+    - "The Philadelphia Negro (1899)"
+    - "Siyahların Ruhları (1903)"
+
+- id: ferdinand-tonnies
+  ad: Ferdinand Tönnies
+  donem: "1855-1936"
+  ekol: Klasik Alman Sosyolojisi
+  cekirdek_kavramlar:
+    - cemaat_gemeinschaft
+    - cemiyet_gesellschaft
+  bas_yapitlar:
+    - "Cemaat ve Cemiyet (1887)"
+
+- id: c-wright-mills
+  ad: C. Wright Mills
+  donem: "1916-1962"
+  ekol: Eleştirel Çatışma Sosyolojisi
+  cekirdek_kavramlar:
+    - sosyolojik_tahayyul
+    - iktidar_seckinleri
+    - kisisel_sorun_kamusal_mesele
+  bas_yapitlar:
+    - "İktidar Seçkinleri (1956)"
+    - "Sosyolojik Tahayyül (1959)"
+
+- id: robert-k-merton
+  ad: Robert K. Merton
+  donem: "1910-2003"
+  ekol: Orta Boy Kuram / İşlevselcilik
+  cekirdek_kavramlar:
+    - acik_gizli_islev
+    - gerilim_tipolojisi
+    - kendini_gerceklestiren_kehanet
+    - orgutlu_suphecilik
+  bas_yapitlar:
+    - "Toplumsal Kuram ve Toplumsal Yapı (1949)"
+
+- id: erving-goffman
+  ad: Erving Goffman
+  donem: "1922-1982"
+  ekol: Sembolik Etkileşimcilik / Dramaturji
+  cekirdek_kavramlar:
+    - dramaturji
+    - on_sahne_arka_sahne
+    - damga_stigma
+    - toplam_kurumlar
+  bas_yapitlar:
+    - "Günlük Yaşamda Benliğin Sunumu (1959)"
+    - "Tımarhaneler (1961)"
+    - "Damga (1963)"
+
+- id: theodor-w-adorno
+  ad: Theodor W. Adorno
+  donem: "1903-1969"
+  ekol: Frankfurt Okulu / Eleştirel Kuram
+  cekirdek_kavramlar:
+    - kultur_endustrisi
+    - aracsal_akil
+    - otoriter_kisilik
+  bas_yapitlar:
+    - "Aydınlanmanın Diyalektiği (1944, Horkheimer ile)"
+    - "Minima Moralia (1951)"
+
+- id: michel-foucault
+  ad: Michel Foucault
+  donem: "1926-1984"
+  ekol: Post-yapısalcılık / İktidar Analitiği
+  cekirdek_kavramlar:
+    - bilgi_iktidar
+    - panoptikon
+    - biyoiktidar
+    - soylem
+    - yonetimsellik
+  bas_yapitlar:
+    - "Hapishanenin Doğuşu (1975)"
+    - "Cinselliğin Tarihi, Cilt 1 (1976)"
+
+- id: pierre-bourdieu
+  ad: Pierre Bourdieu
+  donem: "1930-2002"
+  ekol: İlişkisel Sosyoloji / Yapısalcı Oluşumculuk
+  cekirdek_kavramlar:
+    - habitus
+    - alan
+    - sembolik_siddet
+    - kulturel_sermaye
+    - sosyal_sermaye
+  bas_yapitlar:
+    - "Ayrım (1979)"
+    - "Pratik Nedenler (1994)"
+    - "Eril Tahakküm (1998)"
+
+- id: bruno-latour
+  ad: Bruno Latour
+  donem: "1947-2022"
+  ekol: Aktör-Ağ Kuramı (ANT) / Bilim ve Teknoloji Çalışmaları
+  cekirdek_kavramlar:
+    - aktor_ag_kurami
+    - insan_disi_eyleyenler
+    - ceviri_sureci
+  bas_yapitlar:
+    - "Biz Hiç Modern Olmadık (1991)"
+    - "Toplumsalı Yeniden Toplamak (2005)"
+
+- id: ziya-gokalp
+  ad: Ziya Gökalp
+  donem: "1876-1924"
+  ekol: Türk Sosyolojisi / Durkheimcı Dayanışmacılık
+  cekirdek_kavramlar:
+    - hars_medeniyet
+    - tesanutculuk
+    - mefkure
+  bas_yapitlar:
+    - "Türkleşmek, İslamlaşmak, Muasırlaşmak (1918)"
+    - "Türkçülüğün Esasları (1923)"
+
+- id: prens-sabahattin
+  ad: Prens Sabahattin
+  donem: "1878-1948"
+  ekol: Türk Sosyolojisi / Science Sociale (Le Play)
+  cekirdek_kavramlar:
+    - tesebbusu_sahsi
+    - ademi_merkeziyet
+    - kamucu_bireyci_toplum
+  bas_yapitlar:
+    - "Türkiye Nasıl Kurtarılabilir? (1918)"
+
+- id: sabri-ulgener
+  ad: Sabri F. Ülgener
+  donem: "1911-1983"
+  ekol: Türk Sosyolojisi / Weberci Zihniyet Sosyolojisi
+  cekirdek_kavramlar:
+    - iktisadi_zihniyet
+    - ortacaglasma
+    - ahlak_ve_iktisat
+  bas_yapitlar:
+    - "İktisadi Çözülmenin Ahlâk ve Zihniyet Dünyası (1951)"
+
+- id: behice-boran
+  ad: Behice Boran
+  donem: "1910-1987"
+  ekol: Türk Sosyolojisi / Ampirik-Materyalist Saha Sosyolojisi
+  cekirdek_kavramlar:
+    - toplumsal_yapi
+    - kirsal_tabakalasma
+    - degisme_dinamigi
+  bas_yapitlar:
+    - "Toplumsal Yapı Araştırmaları (1945)"
+
+- id: niyazi-berkes
+  ad: Niyazi Berkes
+  donem: "1908-1988"
+  ekol: Türk Sosyolojisi / Tarihsel-Kurumsal Sosyoloji
+  cekirdek_kavramlar:
+    - cagdaslasma
+    - laiklesme
+    - din_devlet_iliskisi
+  bas_yapitlar:
+    - "Türkiye'de Çağdaşlaşma (1964)"
+
+- id: mubeccel-kiray
+  ad: Mübeccel B. Kıray
+  donem: "1923-2007"
+  ekol: Türk Sosyolojisi / Yapısal-Ampirik Kent ve Kır Analizi
+  cekirdek_kavramlar:
+    - tampon_kurumlar
+    - hizli_toplumsal_degisme
+    - sacaklanma
+  bas_yapitlar:
+    - "Ereğli: Ağır Sanayiden Önce Bir Sahil Kasabası (1964)"
+
+- id: serif-mardin
+  ad: Şerif Mardin
+  donem: "1927-2017"
+  ekol: Türk Sosyolojisi / Tarihsel-Kültürel Siyasal Sosyoloji
+  cekirdek_kavramlar:
+    - merkez_cevre
+    - mahalle_baskisi
+    - turk_modernlesmesi
+  bas_yapitlar:
+    - "Din ve İdeoloji (1969)"
+    - "Türk Modernleşmesi (1991)"
+
+- id: cemil-meric
+  ad: Cemil Meriç
+  donem: "1916-1987"
+  ekol: Eleştirel Kültür ve Düşünce Tarihi
+  cekirdek_kavramlar:
+    - izmler_elestirisi
+    - kamus_ve_dil
+    - dogu_bati_zihniyeti
+  bas_yapitlar:
+    - "Bu Ülke (1974)"
+    - "Mağaradakiler (1978)"
+
+- id: erol-gungor
+  ad: Erol Güngör
+  donem: "1938-1983"
+  ekol: Türk Sosyolojisi / Kültür ve Sosyal Psikoloji
+  cekirdek_kavramlar:
+    - kultur_degismesi
+    - aydin_yabancilasmasi
+    - degerler_sistemi
+  bas_yapitlar:
+    - "Kültür Değişmesi ve Milliyetçilik (1980)"
+
+- id: kemal-karpat
+  ad: Kemal Karpat
+  donem: "1923-2019"
+  ekol: Sosyolojik Tarih ve Göç Çalışmaları
+  cekirdek_kavramlar:
+    - gecekondu_butunlesmesi
+    - kirsaldan_goc
+    - osmanli_nufusu
+  bas_yapitlar:
+    - "Gecekondu: Kırsal Göç ve Kentleşme (1976)"
+    - "Osmanlı Nüfusu 1830-1914 (1985)"
+
+- id: zygmunt-bauman
+  ad: Zygmunt Bauman
+  donem: "1925-2017"
+  ekol: Geç Modernite Sosyolojisi
+  cekirdek_kavramlar:
+    - akiskan_modernite
+    - guvencesizlik
+    - yabancilastirma
+  bas_yapitlar:
+    - "Sosyolojik Düşünmek (1990)"
+    - "Akışkan Modernite (2000)"
+    - "Akışkan Aşk (2003)"
+
+- id: byung-chul-han
+  ad: Byung-Chul Han
+  donem: "1959-"
+  ekol: Çağdaş Kültür Eleştirisi / Psikopolitika
+  cekirdek_kavramlar:
+    - performans_toplumu
+    - oz_somuru
+    - psikopolitika
+    - seffaflik_toplumu
+  bas_yapitlar:
+    - "Yorgunluk Toplumu (2010)"
+    - "Psikopolitika (2014)"
+
+- id: shoshana-zuboff
+  ad: Shoshana Zuboff
+  donem: "1951-"
+  ekol: Dijital ve Ekonomik Sosyoloji
+  cekirdek_kavramlar:
+    - gozetim_kapitalizmi
+    - davranissal_artik
+    - enstrumentaryan_iktidar
+  bas_yapitlar:
+    - "Gözetim Kapitalizmi Çağı (2019)"
