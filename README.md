@@ -1,6 +1,3 @@
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ﻿# umran-kulliyati
 
 ![umran-kulliyati — Bireyden Algoritmaya Sosyoloji Külliyatı](gorseller/kapak-umran-kulliyati.jpg)
