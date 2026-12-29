@@ -588,3 +588,10 @@ Detaylar için [`CONTRIBUTING.md`](CONTRIBUTING.md) dosyasına göz atabilirsini
 
 - Bu depodaki özgün metinler, derlemeler, tablolar ve görseller **Creative Commons Atıf–AynıLisanslaPaylaş 4.0 (CC BY-SA 4.0)** lisansıyla paylaşılmaktadır.
 - `araclar/` altındaki yardımcı betikler **MIT Lisansı** altındadır.
+
+---
+
+<p align="center">
+  <em>“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”</em><br>
+  <sub>— Bediüzzaman Said Nursî</sub>
+</p>
